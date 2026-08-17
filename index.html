@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>โรงเรียนนราศึกษา - ยินดีต้อนรับ</title>
+  <style>
+    :root{
+      --blue-900:#0b3d91;
+      --blue-700:#1e62c8;
+      --blue-500:#3a8ef0;
+      --bg:linear-gradient(135deg,var(--blue-700),var(--blue-500));
+      --card:#ffffff;
+    }
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial;}
+    body{background:var(--bg);color:#fff;display:flex;align-items:center;justify-content:center;padding:32px}
+    .container{max-width:920px;width:100%;background:rgba(255,255,255,0.06);backdrop-filter: blur(6px);border-radius:12px;padding:36px;box-shadow:0 8px 30px rgba(11,61,145,0.25);}
+    .header{display:flex;align-items:center;gap:20px}
+    .logo{width:88px;height:88px;border-radius:12px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:20px}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:8px 0 20px;color:rgba(255,255,255,0.9)}
+    .card{background:var(--card);color:var(--blue-900);padding:28px;border-radius:10px;margin-top:18px}
+    .welcome{font-size:20px;margin:0 0 12px}
+    .school{font-weight:700}
+    .cta{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:8px;background:var(--blue-700);color:#fff;text-decoration:none;font-weight:600}
+    .note{font-size:13px;color:rgba(0,0,0,0.6);margin-top:10px}
+    @media (max-width:600px){.header{flex-direction:column;align-items:flex-start}.logo{width:64px;height:64px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">นร</div>
+      <div>
+        <h1>โรงเรียนนราศึกษา</h1>
+        <p class="lead">อำเภอเมืองนราธิวาส จังหวัดนราธิวาส</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="welcome">ยินดีต้อนรับเข้าสู่เว็บไซต์ของ <span class="school">โรงเรียนนราศึกษา</span></p>
+      <p>ยินดีต้อนรับผู้ปกครอง นักเรียน และผู้ที่สนใจ สนใจติดตามข่าวสาร กิจกรรม และระบบสนับสนุนการนิเทศออนไลน์ของโรงเรียน</p>
+
+      <!-- เปลี่ยนค่า href ด้านล่างเป็น URL จริงของระบบนิเทศออนไลน์ -->
+      <a class="cta" href="#" id="btn-supervision">เข้าสู่ระบบนิเทศออนไลน์</a>
+
+      <p class="note">หากต้องการให้ปุ่มตรงไปยังระบบจริง ให้แก้ไข attribute href ของลิงก์ id="btn-supervision"</p>
+    </div>
+  </div>
+
+  <script>
+    // Optional: ถ้าต้องการให้ลิงก์เปิดในหน้าใหม่ ให้เปลี่ยน href เป็น URL จริง เช่น:
+    // document.getElementById('btn-supervision').href = 'https://your-system.example/login';
+  </script>
+</body>
+</html>
